@@ -1,0 +1,17 @@
+{
+  "name": "Adm Kelas — Administrasi Kelas Terpadu",
+  "short_name": "Adm Kelas",
+  "description": "Presensi, Buku Induk Siswa, Inventaris Kelas, dan Kalender Pendidikan & Analisis Minggu Efektif",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#E6F0F2",
+  "theme_color": "#0E3B4C",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%230E3B4C'/%3E%3Cpath d='M52 60c0-6 5-10 11-10h66c6 0 11 4 11 10v72c0 6-5 10-11 10H63c-6 0-11-4-11-10V60z' fill='none' stroke='%23FAF6EE' stroke-width='9'/%3E%3Cpath d='M96 52v88M68 78h16M68 98h16M108 78h16M108 98h16' stroke='%23E0B98B' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
